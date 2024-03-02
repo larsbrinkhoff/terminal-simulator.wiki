@@ -5,3 +5,4 @@ Photos.
 ![Top](https://github.com/larsbrinkhoff/terminal-simulator/assets/775050/372b44ae-9123-4b66-b275-340b9b7420bf)
 ![Color matching](https://github.com/larsbrinkhoff/terminal-simulator/assets/775050/27844075-6e61-41c0-833d-0111259666eb)
 ![Color matching](https://github.com/larsbrinkhoff/terminal-simulator/assets/775050/026c768e-f9e0-422e-8d68-c561f21cc84a)
+![Measurements](https://github.com/larsbrinkhoff/terminal-simulator/assets/775050/de5b0d8d-c2ce-4912-9a2a-59964d4398ba)
